@@ -91,5 +91,4 @@ about:
 extra:
   feedstock-name: ${{ repo_name }}
   recipe-maintainers:
-    - traversaro
-    - Tobias-Fischer
+    - conda-forge/gz-sim
