@@ -4,7 +4,7 @@ context:
   component_name: fuel-tools
   cmake_name: fuel_tools
   repo_name: ${{ "gz-" + component_name }}
-  version: "11.0.1"
+  version: "11.0.2"
   major_version: "11"
   name: ${{ repo_name }}
   component_version: ${{ component_name + major_version }}
@@ -17,7 +17,7 @@ recipe:
 
 source:
   - url: https://github.com/gazebosim/${{ repo_name }}/archive/${{ repo_name }}${{ major_version }}_${{ version }}.tar.gz
-    sha256: ec5ce3f6eeea719ca742838a141c3babfdf00d860930212190c3d71f7f7d72f8
+    sha256: 2c9d1af2ac90ec27fa2af668102b0c9f6ab2d53e286c28e59a2e970d41e5c719
 
 build:
   number: 0
