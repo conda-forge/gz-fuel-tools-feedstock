@@ -220,6 +220,5 @@ In order to produce a uniquely identifiable distribution:
 Feedstock Maintainers
 =====================
 
-* [@Tobias-Fischer](https://github.com/Tobias-Fischer/)
-* [@traversaro](https://github.com/traversaro/)
+* [@conda-forge/gz-sim](https://github.com/orgs/conda-forge/teams/gz-sim/)
 
